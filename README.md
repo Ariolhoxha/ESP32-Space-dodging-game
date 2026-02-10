@@ -1,4 +1,4 @@
-# ESP32-Space-dodging-game (Programmed with MicroPython)
+# ESP32 Space dodging game (Programmed with MicroPython)
 
 An Esp32 project using an OLED Display (0.91" 128x32 I2C SSD1306).
 
