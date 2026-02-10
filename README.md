@@ -44,7 +44,7 @@ An Esp32 project using an OLED Display (0.91" 128x32 I2C SSD1306).
 + For me, the best way it worked was putting the esp32 on the bottom of the breadboard so the port won't be stopped by the other parts.
 + The screen was put on the top of the breadboard for a better-looking style
 + As for the buttons, they were put in the most comfortable spot so they wouldn't be hard to press
-For the organization of the wires, its complety up to you. I would recommend using breadboard jumper wires without the female or male tops on.
+For wire organization, it's completely up to you. I recommend using breadboard jumper wires without the female or male tops on.
 ![pF0bN](https://github.com/user-attachments/assets/d10735e8-e48b-4bf6-b107-b4f7b2747e0b)
 
 # 4. Game features / How to play.
@@ -54,7 +54,8 @@ For the organization of the wires, its complety up to you. I would recommend usi
 + After beating the last boss, you finish the simple game by reaching the sun and committing suicide.
 
 # 5. The future of the game
-+ Well, for me it was just a hobby thing, but I had fun. I'm planning on continuing the game, getting a bigger screen is the main goal right now, and with the new screen, expanding the story (Maybe even add some lore to a simple doging game)
++ Well, for me, it was just a hobby thing, but I had fun. I'm planning on continuing the game, getting a bigger screen is the main goal right now, and with the new screen, expanding the story (Maybe even add some lore to a simple doging game)
 + I am open to criticism by anyone. I am not a pro and just trying to share my cool little gimmick game with other people.
 
 
+Created by Joli.h
